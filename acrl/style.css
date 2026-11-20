@@ -301,3 +301,23 @@ table td:first-child {
 .bluesky { background: #6a6a6a; content: url(/icons/bluesky.svg); }
 .buttons a.bluesky:hover{ content: url(/icons/bluesky-hover.svg); }
 .rss { content: url(/icons/rss.svg); }
+
+/**************************************************** MISCELLANY ******************************************************/
+
+.squidler-text:before {
+    content: "";
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background-image: url(/img/mascot.png);
+    background-size: contain;   /* or a specific size, e.g. 16px 16px */
+    background-repeat: no-repeat;
+    vertical-align: middle;
+}
+.squidler-text {
+    background: var(--accent-purple);
+    border-radius: 12px;
+    margin: 12px;
+    padding: 12px;
+    color: var(--font-secondary);
+}

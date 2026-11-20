@@ -174,7 +174,7 @@ As always, thanks for reading.
     its feedback loop?
 
 [^7]: Astute readers might notice that this is just "getting rid of some of the layers" which is a concept I haven't
-    talked about [on the blog](./XXXX-2023-08-14-thoughts-scheduling-autoscaling.md) for a while, but I still think
+    talked about [on the blog](2023-08-14-thoughts-scheduling-autoscaling.md) for a while, but I still think
     about basically all the time.
 
 [^8]: "But David," I hear you say, "I'm just a lowly platform engineer, and that stuff is controlled by our service mesh
