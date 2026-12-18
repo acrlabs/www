@@ -16,8 +16,8 @@ things we genuinely love. All of you will receive, free of charge, this list of 
 special person in your life at your own expense. If you aren't feeling the season you may also just enjoy this list as a
 small window into the twisted minds at ACRL. Enjoy!
 
-Note: None of the links in this article provide affiliate revenue to ACRL. To support the blog become a paid subscriber.
-Seriously, do it now.
+Note: None of the links in this article provide affiliate revenue to ACRL[^1]. To support the blog become a paid
+subscriber.  Seriously, do it now.
 
 ## Ian's Picks
 
@@ -127,6 +127,93 @@ shares lying around.
 
 Lego Executor Super Star Destroyer - $799.99 plus tax
 
-## David's Picks
+## drmorr's Picks
+
+Thanks, Ian, that was, uh, an inspiring list.  I don't know how to connect Atuin to my old chisel yet, but I can say
+with confidence that if I ever drop my Super Star Destroyer lego set all I need to do to reconstruct it is run `pulumi
+up`.  Nearly all of my friends have _also_ been stuck in the CVE mines for some weird reason, maybe somebody should do
+something about that---but anyways I'm dedicating my list of "stuff I like" to them too.
+
+### Tailscale
+
+This is the counterpart to Ian's Pulumi choice: two pieces of technology that "just &$(\*ing works".  I put off setting
+up Tailscale for a long time because it sounded like a really complicated bit of networking, but seriously---I clicked
+three buttons and then I could have all my machines on the same network talking to each other, including all of the EC2
+instances on my private VPC.  The best thing about it is that it's free for open source maintainers!  I wonder how you
+become one of those...
+
+*The lanky fella in row 3F shouts out "just use wireguard and Nix!"  He is escorted out of the audience by security.*
+
+Tailscale - free, as long as you're willing to get spammed by AI-generated pull-requests from now till eternity.
+
+### Dogs
+
+I'm honestly kinda surprised Ian didn't mention this, but we're both dog people at ACRL.  Look, this is probably the
+single most stressful time I've ever seen in the tech industry.  Everyone on the planet is swamped, overworked, and
+terrified that AI is going to take their jobs.  You know what helps with stress?  Dogs.  They're soft, cuddly, and great
+stress relievers.  It's scientifically proven!  Seriously, look at this cutie:
+
+![a cute white terrier mix mutt looking longingly at the camera](/img/posts/chloe.jpg)
+
+The only downside to having a dog is, well, they're expensive, time-consuming, might chew on all your legos, require
+endless care and attention, will scratch up your floors, may result in excess bodily fluids inside your house, they will
+attack the postman on sight, sometimes they have fleas, they don't understand that skunks are not actually fun plush
+toys, they are constantly jumping up on strangers and annoying all your house guests, and they---DAMN IT CHLOE GET OUT
+OF THERE!!!  Sorry, one second, brb.
+
+Anyways, like I was saying, I think we can all agree that the world would be a better place if we all had a dog.
+
+*The emotional support poodle disguised as a service animal stuffed in an old lady's backpack in the back of the
+auditorium barks in solidarity.*
+
+Dogs - thousands of dollars in food, supplies, and vet fees; stress relief in the onslaught of events of 2026 -
+priceless.
+
+### Arch Linux
+
+I'm an Arch user, I just needed to find a way to work that into the post somewhere.  Look, I've only had it completely
+brick my system once, and the Arch wiki was fantastic in helping me recover!
+
+*That same lanky fella, now struggling with the security guard, shouts back "NIX IS BETTER, YOU JERK!"*
+
+Arch Linux - free, unless you value your sanity
+
+### Fromage
+
+This holiday season have you considered getting Fromage for your loved ones?  No, not cheese, it's a board game about
+making cheese.  It's a delightful ~~worker~~ cheese placement game, where each wedge of cheese that you place gives you
+an immediate bonus, and (possibly) an end-of-game bonus, but be careful because the more valuable cheese placement
+locations means that wedge of cheese will be unavailable for a longer period of time.  It features a fun rotating board
+and lots of different types of cheese; you can complete a game in under an hour, but it still has interesting strategy
+and tough decisions to make on the way to winning.  This is a great addition to the catalog of the board game
+aficionado in your life!
+
+*Everyone in the audience looks under their seat to discover a small wedge of cheese and four wooden meeples*
+
+Fromage, the board game - $55 on Amazon
+
+### Signal
+
+Here's the thing that's amazing to me about Signal: not only is it a private, more secure messaging platform, it _also_
+offers a better user experience than standard SMS.  While I am rather more paranoid about security things than I need to
+be, I mostly just try to get everyone I know using Signal because it's so much nicer.  Half the time my SMS messages
+don't go through to people, particularly if they're using Apple products.  iMessage sounds great, I guess, if I were
+willing to drop a few million dollars to buy into the Apple ecosystem, but Signal just works, everywhere, across all
+platforms, with an extremely nice UX.  Seriously!  Go install Signal, and get all your friends to install it too.  Then
+we can all be Signal buddies.
+
+*The NSA agent in the front row smirks with a knowing expression on his face*
+
+Signal - free and easy to use!
 
 ## Conclusion
+
+Well that's a wrap!  Normally we'd conclude with a "stuff that ACRL did in 2026" wrap-up post, but to be perfectly
+honest, well, did we really do anything this year?  Hard to say.  Maybe next year will be better.
+
+Wishing all of you a very happy holiday season, and many successful Kubernetes simulations in 2027,
+
+~drmorr and ian
+
+[^1]: To prove it, this article doesn't even _have_ any links.  If you like this stuff you're gonna have to find it
+    yourself.
