@@ -38,11 +38,8 @@ jobs:
           key: ${{ secrets.WWWKEY }}
           known_hosts: ${{ secrets.KNOWN_HOSTS }}
 
-      - name: Install poetry
-        uses: snok/install-poetry@a783c322200f0519c7926aa6faa857c4e23e9263  # v1.4.2
-
-      - name: Install deps
-        run: poetry install
+      - name: Install uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
 
       - name: Install apps
         run: cargo binstall skctl sk-ctrl sk-driver sk-tracer -y

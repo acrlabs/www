@@ -15,7 +15,7 @@ Both sites are:
 ### Prerequisites
 
 - Python 3 (^3.11)
-- Poetry (for dependency management)
+- UV (for dependency management)
 - Git (for version control)
 - Just (command runner)
 
@@ -34,13 +34,8 @@ Both sites are:
 ### Running Site Previews
 
 1. `cd` to the base directory of your local copy `www` repo
-2. Initialize the poetry virtual environment and install dependencies with:
 
-   ```sh
-   poetry install
-   ```
-
-3. Run the `serve` command:
+2. Run the `serve` command:
 
     ```sh
    just serve {site}
@@ -52,12 +47,12 @@ Both sites are:
    just serve acrl
    ```
 
-4. The site will now be accessible at:
+3. The site will now be accessible at:
 
    - ACRL - `http://localhost:8000`
    - SimKube - `http://localhost:8001`
 
-5. `Ctrl + C` in the same terminal to terminate
+4. `Ctrl + C` in the same terminal to terminate
 
 ### Contributing
 
