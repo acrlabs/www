@@ -1,5 +1,5 @@
 ---
-title: "ACRL's Favorite Things: A holiday gift guide for the nerd in your life"
+title: "ACRL's Favorite Things 2026"
 authors:
   - ian
 datetime: 2026-12-18 11:00:00
@@ -8,20 +8,20 @@ template: post.html
 
 Audience members, please take a moment to look under your seats. There you will find the only gift that keeps on
 giving. That's right: it's an unlimited supply of CVEs forever! The hosts would like to remind you that these gifts
-are non-returnable, non-legislatable, and most certainly taxable. Congratulations.
+are non-returnable, non-legislatable[^1], and most certainly taxable. Congratulations.
 
 Today we pause for a time-honored tradition: ~~capitalism~~ our favorite things. But instead of hawking you thinly
 veiled UTM links to line our pockets with that sweet affiliate revenue, we thought we'd just mention a few
-things we genuinely love. All of you will receive, free of charge, this list of recommendations. So buy something for a
-special person in your life at your own expense. If you aren't feeling the season, you may also just enjoy this list as
-a small window into the twisted minds at ACRL. Enjoy!
+things we genuinely love. So buy something for a
+special person in your life[^2] at your own expense. If you aren't feeling the season, you may also just enjoy this list
+as a small window into the twisted minds at ACRL. Enjoy!
 
-Note: None of the links in this article provide affiliate revenue to ACRL[^1]. To support the blog, become a paid
+Note: None of the links in this article provide affiliate revenue to ACRL[^3]. To support the blog, become a paid
 subscriber. Seriously, do it now.
 
 ## Ian's Picks
 
-We all have a few friends who have been stuck in the CVE mines leaping from incident to incident for the last several
+We all have a few friends who have been stuck in the CVE mines leaping from incident to incident for
 months with no end in sight. So I'd like to dedicate my picks this year to them.
 
 ### For the engineer looking for the exit from HCL hell
@@ -29,13 +29,13 @@ months with no end in sight. So I'd like to dedicate my picks this year to them.
 What if you just wrote your IaC in whatever language you already know? Enter Pulumi. Firstly, they have an extremely
 cute mascot which is incredibly important. In a study I just made up, nine out of ten dentists agreed that tech
 companies with cute mascots outperformed their competition. Secondly, writing Pulumi is nice and writing HCL is not.
-We self-host our stacks in S3. We like it so much we're trying to use it more, and I can't say that about many tools.
+We self-host our stacks in S3 and we like it so much we're trying to use it more, and I can't say that about many tools.
 
 Why do we like it? Pulumi lets you write IaC in real programming languages like Go and Python. No weird shoehorning of
 loop constructs or black magic workarounds. Creating a bunch of AWS users? You can just write a small helper with a for
-loop, no special syntax to remember. Today we mainly write IaC in Python thanks to Pulumi which I find a welcome relief.
+loop, no special syntax to remember. Today thanks to Pulumi we mainly write IaC in Python which I find a welcome relief.
 
-We got to meet some of the folks from Pulumi at KubeCon and they seem unusually engaged in how users are actually
+Also, we got to meet some of the folks from Pulumi at KubeCon and they seem unusually engaged in how users are actually
 experiencing their product. Hat tip to them.
 
 *The host tosses a Pulumipus plushie to a 9-year-old in the audience only for the child to have it ripped away by Mark
@@ -49,8 +49,8 @@ I've been using and recommending Atuin obsessively this year. I rarely type thin
 do type correctly I'm remembering the wrong command anyway. Atuin lets me keep a searchable history of my commands,
 helping me find exactly what I need faster. Instead of pressing up-arrow twenty times I can trigger Atuin with `Ctrl+R`
 and search my command history. Plus, I can sync that history across machines. Syncing is easy to configure, so
-I can turn it off on machines I don't own and keep just the local history. I don't think I could live without Atuin,
-and I am probably missing a bunch of other cool things you can do with it.
+I can turn it off on machines I don't own and keep just the local history. I could live without Atuin but I don't want
+to, and I am probably missing a bunch of other cool things you can do with it.
 
 *The woman in 4J forgets where she is for a moment but `Ctrl-R`'s in time to remember to clap.*
 
@@ -59,16 +59,16 @@ Atuin from $0
 ### For the builder and tinkerer on a budget
 
 I don't know how to say this any other way, but shit's expensive. Recently I was shopping for some homelab hardware,
-specifically a mini PC to use as a home media server. I was looking at a new N100, and it was over $300. If, like me,
+specifically a mini PC to use as a home media server. I was looking at a new N100, and it was over $300! If, like me,
 you've been waiting for hardware prices to come down so you can build stuff, stop waiting and consider adopting some
 gently or not-so-gently used tech from a local recycler. Every major metro has one or more tech recyclers selling used
 business machines, NAS units, handmade speakers, old hard drives, full racks, and used Macs at steep discounts. I
-grabbed a very used OptiPlex 7060 for half of what I was looking at for the new N100 and about 30% less than similar
-units on eBay. My recycler of choice also offered a 30-day return window, and some offer longer warranties. So far it
+grabbed a very used OptiPlex 7060[^4] for half of what I was looking at for the new N100 and about 30% less than similar
+units on eBay. My recycler of choice offers a 30-day return window, and some even offer warranties. So far it
 has more than met my needs.
 
 Before you get your hopes up, keep in mind that even used gear prices have increased. Sam Altman's quest to
-assimilate all ram on earth into the borg knows no bounds. Recyclers know what they have, but befriend one and check
+assimilate all ram into the borg knows no bounds. Recyclers know what they have, but befriend one and check
 their stock often, and you are likely to find what you need. Another source for good used tech is eBay, but it can be
 hit-and-miss. Buy carefully, know the return policy, and run your own benchmarks. BTW you will likely need to piece
 together your kit. I sourced my power cord from eBay with no issues.
@@ -85,6 +85,8 @@ giving old tools a new home. You can source vintage tools successfully from gara
 collectors' meetups. If you are just getting into woodworking, even if you don't use hand tools yet, pick up some cheap
 used hand tools and restore them yourself. Many of these tools will serve you for a lifetime and some will be passed
 down to the next generation. Here are a few to look out for to get you started:
+
+![a picture of a vintage saw, handplane, and two chisels](/img/posts/vintage-tools.jpg)
 
 #### Disston saws
 
@@ -171,6 +173,7 @@ priceless.
 I'm an Arch user, I just needed to find a way to work that into the post somewhere.  Look, I've only had it completely
 brick my system once, and the Arch wiki was fantastic in helping me recover!
 
+<!-- markdownlint-disable-next-line MD036 -->
 *That same lanky fella, now struggling with the security guard, shouts back "NIX IS BETTER, YOU JERK!"*
 
 Arch Linux - free, unless you value your sanity
@@ -212,5 +215,8 @@ Wishing all of you a very happy holiday season, and many successful Kubernetes s
 
 ~drmorr and ian
 
-[^1]: To prove it, this article doesn't even _have_ any links.  If you like this stuff you're gonna have to find it
+[^1]: Is that even a word?
+[^2]: Even if that special person is **you**
+[^3]: To prove it, this article doesn't even _have_ any links.  If you like this stuff you're gonna have to find it
     yourself.
+[^4]: Named OptiPlexPrime, and yes, I know it's not original
